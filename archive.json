@@ -195,6 +195,29 @@
   "store": "JUMP SHOP",
   "url": "https://livepocket.jp/e/7m-u9"
  },
+ "c/lawson-co-jp/ポケカ-mega-30th-celebrationローソン-loppi-抽選-0548db": {
+  "product": "ポケカ MEGA 30th CELEBRATIONローソン Loppi 抽選",
+  "store": "lawson.co.jp",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "platform": "lawson.co.jp",
+  "url": "https://www.lawson.co.jp/lab/entertainment/art/20260623_giftpokemon.html",
+  "has_time": true,
+  "deadline": "2026-11-29T23:30:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": [
+    "ポケモンカード プレイヤーズクラブのIDが必要"
+   ]
+  },
+  "last_seen": "2026-11-26"
+ },
  "c/livepocket/フルコンプ-ポケカ-30th-celebration-カードセット-9種1セット-c8a81a": {
   "product": "フルコンプ ポケカ「30th CELEBRATION カードセット」9種1セット",
   "store": "LivePocket",
@@ -1529,7 +1552,7 @@
     "15歳以上"
    ]
   },
-  "last_seen": "2026-11-24"
+  "last_seen": "2026-11-26"
  },
  "c/プレミアムバンダイ/ワンピカ-プレミアムカードコレクション-one-piece-day-26-3次予-613a2c": {
   "product": "ワンピカ プレミアムカードコレクション -ONE PIECE DAY'26-【3次予約】",
@@ -1779,6 +1802,27 @@
   "deadline": "2026-09-27T23:59:00+09:00",
   "start": "2026-09-26T23:59:00+09:00",
   "last_seen": "2026-09-22"
+ },
+ "c/抽選に応募する/ポケカ-mega-拡張パック-ハドウシーカー-1box-送料無料-546a52": {
+  "product": "ポケカ MEGA 拡張パック「ハドウシーカー」 1BOX ・送料無料",
+  "store": "「抽選に応募する」",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "platform": "toreca-port.com",
+  "url": "https://www.toreca-port.com/items/166900843",
+  "has_time": true,
+  "deadline": "2026-11-27T10:00:00+09:00",
+  "start": "2026-11-24T20:00:00+09:00",
+  "start_has_time": true,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "last_seen": "2026-11-26"
  },
  "c/新宿マルイ本館4階/one-piece-base-shop-入店予約抽選-eabe0d": {
   "product": "ONE PIECE BASE SHOP 入店予約抽選",
