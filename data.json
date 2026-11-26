@@ -68,5 +68,28 @@
   "checked": "2026-11-15",
   "vstatus": "ok",
   "vreason": ""
+ },
+ {
+  "deadline": "2026-11-30T23:59:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ポケカ セット商品再入荷分・キャンセル分",
+  "exclusive": false,
+  "charge": false,
+  "store": "トレカプラザ55通販店",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": [
+    "1人1回まで"
+   ]
+  },
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMYEQnQHZIXlZXRSR5pLb7glqN5fz9uBp-pVcEjKiMC4VfHg/viewform",
+  "platform": "Googleフォーム",
+  "path": "c/トレカプラザ55通販店/ポケカ-セット商品再入荷分-キャンセル分-12144b"
  }
 ]

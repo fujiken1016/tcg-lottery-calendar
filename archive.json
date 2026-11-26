@@ -216,7 +216,7 @@
     "ポケモンカード プレイヤーズクラブのIDが必要"
    ]
   },
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-11-27"
  },
  "c/livepocket/フルコンプ-ポケカ-30th-celebration-カードセット-9種1セット-c8a81a": {
   "product": "フルコンプ ポケカ「30th CELEBRATION カードセット」9種1セット",
@@ -1076,6 +1076,29 @@
   "charge": false,
   "last_seen": "2026-11-06"
  },
+ "c/トレカプラザ55通販店/ポケカ-セット商品再入荷分-キャンセル分-12144b": {
+  "product": "ポケカ セット商品再入荷分・キャンセル分",
+  "store": "トレカプラザ55通販店",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "platform": "Googleフォーム",
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMYEQnQHZIXlZXRSR5pLb7glqN5fz9uBp-pVcEjKiMC4VfHg/viewform",
+  "has_time": true,
+  "deadline": "2026-11-30T23:59:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": [
+    "1人1回まで"
+   ]
+  },
+  "last_seen": "2026-11-27"
+ },
  "c/トレカプラザ55通販店/ポケカ-拡張パック-ハドウシーカー-268096": {
   "product": "ポケカ 拡張パック ハドウシーカー",
   "store": "トレカプラザ55通販店",
@@ -1552,7 +1575,7 @@
     "15歳以上"
    ]
   },
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-11-27"
  },
  "c/プレミアムバンダイ/ワンピカ-プレミアムカードコレクション-one-piece-day-26-3次予-613a2c": {
   "product": "ワンピカ プレミアムカードコレクション -ONE PIECE DAY'26-【3次予約】",
@@ -1822,7 +1845,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-11-27"
  },
  "c/新宿マルイ本館4階/one-piece-base-shop-入店予約抽選-eabe0d": {
   "product": "ONE PIECE BASE SHOP 入店予約抽選",
