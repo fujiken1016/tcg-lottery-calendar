@@ -1,26 +1,5 @@
 [
  {
-  "deadline": "2026-11-27T10:00:00+09:00",
-  "has_time": true,
-  "start": "2026-11-24T20:00:00+09:00",
-  "start_has_time": true,
-  "product": "ポケカ MEGA 拡張パック「ハドウシーカー」 1BOX ・送料無料",
-  "exclusive": false,
-  "charge": false,
-  "store": "「抽選に応募する」",
-  "kind": "抽選",
-  "receipt": "配送あり",
-  "cond": {
-   "member": null,
-   "past": null,
-   "idv": null,
-   "other": []
-  },
-  "url": "https://www.toreca-port.com/items/166900843",
-  "platform": "toreca-port.com",
-  "path": "c/抽選に応募する/ポケカ-mega-拡張パック-ハドウシーカー-1box-送料無料-546a52"
- },
- {
   "deadline": "2026-11-29T23:30:00+09:00",
   "has_time": true,
   "start": null,
@@ -68,6 +47,29 @@
   "checked": "2026-11-15",
   "vstatus": "ok",
   "vreason": ""
+ },
+ {
+  "deadline": "2026-11-29T23:59:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ポケカ 30th CELEBRATION BOX",
+  "exclusive": false,
+  "charge": false,
+  "store": "ポケモンカードラウンジ渋谷",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": "受取時などに本人確認書類が必要",
+   "other": [
+    "ポケモンカード プレイヤーズクラブのIDが必要"
+   ]
+  },
+  "url": "https://cloud-pass.jp/pr/98e6a804c482ebeb4e329c49224a346767bc80eb5e4ca4372d5960292993347b",
+  "platform": "cloud-pass.jp",
+  "path": "c/ポケモンカードラウンジ渋谷/ポケカ-30th-celebration-box-1c0d5d"
  },
  {
   "deadline": "2026-11-30T23:59:00+09:00",

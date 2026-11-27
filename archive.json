@@ -216,7 +216,7 @@
     "ポケモンカード プレイヤーズクラブのIDが必要"
    ]
   },
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-11-28"
  },
  "c/livepocket/フルコンプ-ポケカ-30th-celebration-カードセット-9種1セット-c8a81a": {
   "product": "フルコンプ ポケカ「30th CELEBRATION カードセット」9種1セット",
@@ -1097,7 +1097,7 @@
     "1人1回まで"
    ]
   },
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-11-28"
  },
  "c/トレカプラザ55通販店/ポケカ-拡張パック-ハドウシーカー-268096": {
   "product": "ポケカ 拡張パック ハドウシーカー",
@@ -1575,7 +1575,7 @@
     "15歳以上"
    ]
   },
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-11-28"
  },
  "c/プレミアムバンダイ/ワンピカ-プレミアムカードコレクション-one-piece-day-26-3次予-613a2c": {
   "product": "ワンピカ プレミアムカードコレクション -ONE PIECE DAY'26-【3次予約】",
@@ -1615,6 +1615,29 @@
   "exclusive": true,
   "charge": false,
   "last_seen": "2026-11-04"
+ },
+ "c/ポケモンカードラウンジ渋谷/ポケカ-30th-celebration-box-1c0d5d": {
+  "product": "ポケカ 30th CELEBRATION BOX",
+  "store": "ポケモンカードラウンジ渋谷",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "platform": "cloud-pass.jp",
+  "url": "https://cloud-pass.jp/pr/98e6a804c482ebeb4e329c49224a346767bc80eb5e4ca4372d5960292993347b",
+  "has_time": true,
+  "deadline": "2026-11-29T23:59:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": "受取時などに本人確認書類が必要",
+   "other": [
+    "ポケモンカード プレイヤーズクラブのIDが必要"
+   ]
+  },
+  "last_seen": "2026-11-28"
  },
  "c/ポケモンカード公式/ポケカ-プロモカード-メガエルレイド-ex-sar-抽選-2-000名-a03a00": {
   "product": "ポケカ プロモカード「メガエルレイド ex」SAR／抽選 2,000名",
