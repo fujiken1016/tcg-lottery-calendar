@@ -93,5 +93,26 @@
   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMYEQnQHZIXlZXRSR5pLb7glqN5fz9uBp-pVcEjKiMC4VfHg/viewform",
   "platform": "Googleフォーム",
   "path": "c/トレカプラザ55通販店/ポケカ-セット商品再入荷分-キャンセル分-12144b"
+ },
+ {
+  "deadline": "2026-11-30T23:59:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ポケカ ハドウシーカー 再販分",
+  "exclusive": false,
+  "charge": false,
+  "store": "竜星のPAO",
+  "kind": "抽選",
+  "receipt": "店頭受取",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": "受取時などに本人確認書類が必要",
+   "other": []
+  },
+  "url": "https://livepocket.jp/e/pdrhv",
+  "platform": "LivePocket",
+  "path": "c/竜星のpao/ポケカ-ハドウシーカー-再販分-af6839"
  }
 ]

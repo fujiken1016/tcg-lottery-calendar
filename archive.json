@@ -2028,6 +2028,27 @@
   "charge": false,
   "last_seen": "2026-11-08"
  },
+ "c/竜星のpao/ポケカ-ハドウシーカー-再販分-af6839": {
+  "product": "ポケカ ハドウシーカー 再販分",
+  "store": "竜星のPAO",
+  "kind": "抽選",
+  "receipt": "店頭受取",
+  "platform": "LivePocket",
+  "url": "https://livepocket.jp/e/pdrhv",
+  "has_time": true,
+  "deadline": "2026-11-30T23:59:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": "受取時などに本人確認書類が必要",
+   "other": []
+  },
+  "last_seen": "2026-11-28"
+ },
  "c/竜星のpao/ワンピカ-ブースターパック-神の支配-op-18-1box-b6f11e": {
   "product": "ワンピカ ブースターパック「神の支配」【OP-18】1BOX",
   "store": "竜星のPAO",
