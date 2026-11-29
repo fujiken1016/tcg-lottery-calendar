@@ -11,7 +11,7 @@
 <meta property="og:title" content="ワンピカ プレミアムカードコレクション -ONE PIECE DAY&#x27;26-【3次予約】｜プレミアムバンダイの抽選（受付終了・10/2(金)締切）">
 <meta property="og:description" content="プレミアムバンダイの「ワンピカ プレミアムカードコレクション -ONE PIECE DAY&#x27;26-【3次予約】」受注販売。締切 10/2(金)　23:00 JST／配送あり。応募条件は公式ページで確認してください。この受付は終了しています。">
 <meta property="og:url" content="https://fujiken1016.github.io/tcg-lottery-calendar/c/%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4/%E3%83%AF%E3%83%B3%E3%83%94%E3%82%AB-%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-one-piece-day-26-3%E6%AC%A1%E4%BA%88-613a2c/">
-<meta name="generated" content="2026-11-29T08:50+09:00">
+<meta name="generated" content="2026-11-30T08:00+09:00">
 <!-- GA4 host-guard J347: 本番ホスト以外(localhost/pages.dev/プレビュー)では計測を送らない -->
 <script>(function(){var w=window;w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments);};if(!/(^|\.)(mainichi-lab|shoubu-lab)\.com$|^fujiken1016\.github\.io$/.test(location.hostname))return;gtag('js',new Date());gtag('config','G-XRJ40EFR6C');var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-XRJ40EFR6C';document.head.appendChild(s);})();</script>
 <script src="../../../oc.js" defer></script>
@@ -154,9 +154,6 @@ footer.site a{display:inline-flex;align-items:center;min-height:48px}
 <li>このページは公式ではありません。条件・在庫・締切の最終的な情報は公式ページが正です。</li>
 <li>この枠の内容に誤りや古い情報を見つけたら、contact@mainichi-lab.comまでお知らせください（件名に店名と商品名）。公式ページで確認して直します。</li>
 </ul>
-<h2>プレミアムバンダイで受付中の他の抽選</h2><ul class="rel">
-<li><a href="https://fujiken1016.github.io/tcg-lottery-calendar/c/%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4/%E3%83%AF%E3%83%B3%E3%83%94%E3%82%AB-luffy-s-%E5%95%86%E5%93%81-258404/">ワンピカ LUFFY&#x27;s ONE PIECE カードゲーム…／締切 11/29(日)</a></li>
-</ul>
 <p class="crumb"><a href="https://fujiken1016.github.io/tcg-lottery-calendar/">← 受付中の抽選を締切順に見る</a></p>
 </main>
 <footer class="site"><div class="wrap"><p>運営：フジケン（個人）。掲載内容は各公式の一次情報をもとに毎日自動生成しています。</p><p><a href="https://note.com/fujiken818" data-aff="NOTE_TCGCAL_FOOT">運営者のnote（AI活用・副業の記事）</a></p></div></footer>
@@ -174,6 +171,11 @@ footer.site a{display:inline-flex;align-items:center;min-height:48px}
 document.querySelectorAll('a.btn').forEach(function(a){
   a.addEventListener('click', function(){
     if (typeof gtag === 'function') gtag('event', 'lottery_click', {store: a.getAttribute('data-store') || '', link_url: a.href});
+  });
+});
+document.querySelectorAll('a[href$="deadline.ics"]').forEach(function(a){
+  a.addEventListener('click', function(){
+    if (typeof gtag === 'function') gtag('event', 'ics_download', {ics_kind: 'deadline', page_path: location.pathname});
   });
 });
 </script>

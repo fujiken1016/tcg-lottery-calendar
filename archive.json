@@ -123,6 +123,27 @@
   "start": "2026-09-25T10:00:00+09:00",
   "last_seen": "2026-09-27"
  },
+ "c/geo-抽選専用サイト/ポケカ-30th-celebration-カードセット-ハドウシーカー-2e2129": {
+  "product": "ポケカ 30th CELEBRATION カードセット／ハドウシーカー",
+  "store": "GEO 抽選専用サイト",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "platform": "draw.geo-online.co.jp",
+  "url": "https://draw.geo-online.co.jp/lottery/",
+  "has_time": true,
+  "deadline": "2026-12-03T17:59:00+09:00",
+  "start": "2026-11-30T11:00:00+09:00",
+  "start_has_time": true,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "last_seen": "2026-11-30"
+ },
  "c/jump-shop-東京ドームシティ店/ワンピカ-ブースターパック-神の支配-op-18-購入用-事前入店抽選-ed6688": {
   "product": "ワンピカ ブースターパック「神の支配」【OP-18】購入用 事前入店抽選",
   "store": "JUMP SHOP 東京ドームシティ店",
@@ -1097,7 +1118,7 @@
     "1人1回まで"
    ]
   },
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "c/トレカプラザ55通販店/ポケカ-拡張パック-ハドウシーカー-268096": {
   "product": "ポケカ 拡張パック ハドウシーカー",
@@ -2047,7 +2068,7 @@
    "idv": "受取時などに本人確認書類が必要",
    "other": []
   },
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "c/竜星のpao/ワンピカ-ブースターパック-神の支配-op-18-1box-b6f11e": {
   "product": "ワンピカ ブースターパック「神の支配」【OP-18】1BOX",
