@@ -19,5 +19,28 @@
   "url": "https://draw.geo-online.co.jp/lottery/",
   "platform": "draw.geo-online.co.jp",
   "path": "c/geo-抽選専用サイト/ポケカ-30th-celebration-カードセット-ハドウシーカー-2e2129"
+ },
+ {
+  "deadline": "2026-12-05T23:59:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ONE PIECEカードゲーム スタートデッキ ST-37 砂漠の王女と海賊たち／ST-38 バロックワークス",
+  "exclusive": false,
+  "charge": false,
+  "store": "JUMP SHOP東京駅店",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": "受取時などに本人確認書類が必要",
+   "other": [
+    "1人1回まで"
+   ]
+  },
+  "url": "https://livepocket.jp/e/ve4y7",
+  "platform": "LivePocket",
+  "path": "c/jump-shop東京駅店/one-pieceカードゲーム-スタートデッキ-st-37-砂漠の王女と海賊たち-81f6e2"
  }
 ]

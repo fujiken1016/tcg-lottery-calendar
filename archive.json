@@ -216,6 +216,29 @@
   "store": "JUMP SHOP",
   "url": "https://livepocket.jp/e/7m-u9"
  },
+ "c/jump-shop東京駅店/one-pieceカードゲーム-スタートデッキ-st-37-砂漠の王女と海賊たち-81f6e2": {
+  "product": "ONE PIECEカードゲーム スタートデッキ ST-37 砂漠の王女と海賊たち／ST-38 バロックワークス",
+  "store": "JUMP SHOP東京駅店",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "platform": "LivePocket",
+  "url": "https://livepocket.jp/e/ve4y7",
+  "has_time": true,
+  "deadline": "2026-12-05T23:59:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": "受取時などに本人確認書類が必要",
+   "other": [
+    "1人1回まで"
+   ]
+  },
+  "last_seen": "2026-12-01"
+ },
  "c/lawson-co-jp/ポケカ-mega-30th-celebrationローソン-loppi-抽選-0548db": {
   "product": "ポケカ MEGA 30th CELEBRATIONローソン Loppi 抽選",
   "store": "lawson.co.jp",
