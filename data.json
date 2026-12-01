@@ -42,5 +42,74 @@
   "url": "https://livepocket.jp/e/ve4y7",
   "platform": "LivePocket",
   "path": "c/jump-shop東京駅店/one-pieceカードゲーム-スタートデッキ-st-37-砂漠の王女と海賊たち-81f6e2"
+ },
+ {
+  "deadline": "2026-12-07T16:59:00+09:00",
+  "has_time": true,
+  "start": "2026-12-01T14:00:00+09:00",
+  "start_has_time": true,
+  "product": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」BOX",
+  "exclusive": false,
+  "charge": false,
+  "store": "ポケモンセンターオンライン",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": [
+    "ポケモンカード プレイヤーズクラブのIDが必要"
+   ]
+  },
+  "url": "https://www.pokemoncenter-online.com/news/?id=20261127#30th-celebration-box",
+  "platform": "ポケモンセンターオンライン",
+  "path": "c/ポケモンセンターオンライン/ポケモンカードゲーム-mega-拡張パック-30th-celebration-b-3adfe5"
+ },
+ {
+  "deadline": "2026-12-07T16:59:00+09:00",
+  "has_time": true,
+  "start": "2026-12-01T14:00:00+09:00",
+  "start_has_time": true,
+  "product": "ポケモンカードゲーム MEGA「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」",
+  "exclusive": false,
+  "charge": false,
+  "store": "ポケモンセンターオンライン",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": [
+    "1人1回まで"
+   ]
+  },
+  "url": "https://www.pokemoncenter-online.com/news/?id=20261127#premium-deck-eevee-umbreon",
+  "platform": "ポケモンセンターオンライン",
+  "path": "c/ポケモンセンターオンライン/ポケモンカードゲーム-mega-30th-celebration-プレミアムデッ-e439c2"
+ },
+ {
+  "deadline": "2026-12-07T16:59:00+09:00",
+  "has_time": true,
+  "start": "2026-12-01T14:00:00+09:00",
+  "start_has_time": true,
+  "product": "ポケモンカードゲーム MEGA「30th CELEBRATION FUTURISTIC BOX」",
+  "exclusive": false,
+  "charge": false,
+  "store": "ポケモンセンターオンライン",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": [
+    "1人1回まで"
+   ]
+  },
+  "url": "https://www.pokemoncenter-online.com/news/?id=20261127#futuristic-box",
+  "platform": "ポケモンセンターオンライン",
+  "path": "c/ポケモンセンターオンライン/ポケモンカードゲーム-mega-30th-celebration-futuris-049afa"
  }
 ]
