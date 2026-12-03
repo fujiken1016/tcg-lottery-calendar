@@ -1,26 +1,5 @@
 [
  {
-  "deadline": "2026-12-03T17:59:00+09:00",
-  "has_time": true,
-  "start": "2026-11-30T11:00:00+09:00",
-  "start_has_time": true,
-  "product": "ポケカ 30th CELEBRATION カードセット／ハドウシーカー",
-  "exclusive": false,
-  "charge": false,
-  "store": "GEO 抽選専用サイト",
-  "kind": "抽選",
-  "receipt": "受取方法は公式で確認",
-  "cond": {
-   "member": null,
-   "past": null,
-   "idv": null,
-   "other": []
-  },
-  "url": "https://draw.geo-online.co.jp/lottery/",
-  "platform": "draw.geo-online.co.jp",
-  "path": "c/geo-抽選専用サイト/ポケカ-30th-celebration-カードセット-ハドウシーカー-2e2129"
- },
- {
   "deadline": "2026-12-05T23:59:00+09:00",
   "has_time": true,
   "start": null,
@@ -111,5 +90,112 @@
   "url": "https://www.pokemoncenter-online.com/news/?id=20261127#futuristic-box",
   "platform": "ポケモンセンターオンライン",
   "path": "c/ポケモンセンターオンライン/ポケモンカードゲーム-mega-30th-celebration-futuris-049afa"
+ },
+ {
+  "deadline": "2026-12-08T15:00:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ワンピカ BOX「世界最強の戦士【OP-17】」",
+  "exclusive": false,
+  "charge": false,
+  "store": "DMM通販",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "url": "https://www.dmm.com/mono/hobby/-/detail/=/cid=c260802008_lo2609/",
+  "platform": "dmm.com",
+  "path": "c/dmm通販/ワンピカ-box-世界最強の戦士-op-17-6baecb"
+ },
+ {
+  "deadline": "2026-12-09T23:59:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ポケカ 拡張パック 30th CELEBRATION BOX",
+  "exclusive": false,
+  "charge": true,
+  "store": "DMMマイカ",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "cond": {
+   "member": null,
+   "past": "過去の購入実績は条件なし",
+   "idv": null,
+   "other": [
+    "1人1回まで"
+   ]
+  },
+  "url": "https://myca.dmm.com/campaign/30thbox-dec03",
+  "platform": "myca.dmm.com",
+  "path": "c/dmmマイカ/ポケカ-拡張パック-30th-celebration-box-60bae9"
+ },
+ {
+  "deadline": "2027-08-05T23:59:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ポケカ 拡張パック バイオレットex BOX",
+  "exclusive": false,
+  "charge": false,
+  "store": "ガンギ",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "url": "https://gangi.co.jp/blog/drawsale-679",
+  "platform": "gangi.co.jp",
+  "path": "c/ガンギ/ポケカ-拡張パック-バイオレットex-box-242c3c"
+ },
+ {
+  "deadline": "2027-08-05T23:59:00+09:00",
+  "has_time": true,
+  "start": null,
+  "start_has_time": false,
+  "product": "ワンピカ OP-17「世界最強の戦士」24パックセット",
+  "exclusive": false,
+  "charge": false,
+  "store": "イオンスタイルオンライン",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "url": "https://aeonretail.com/Page/k-lottery_sale_02.aspx",
+  "platform": "aeonretail.com",
+  "path": "c/イオンスタイルオンライン/ワンピカ-op-17-世界最強の戦士-24パックセット-21a1a0"
+ },
+ {
+  "deadline": "2027-08-05T23:59:00+09:00",
+  "has_time": false,
+  "start": "2027-08-05T23:59:00+09:00",
+  "start_has_time": false,
+  "product": "DB STORY BOOSTER 01【ST01】",
+  "exclusive": false,
+  "charge": false,
+  "store": "ナムコパークス オンライン「購入権チケット」",
+  "kind": "抽選",
+  "receipt": "受取方法は公式で確認",
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "url": "https://parks2.bandainamco-am.co.jp/category/ECCL00000052/",
+  "platform": "parks2.bandainamco-am.co.jp",
+  "path": "c/ナムコパークス-オンライン-購入権チケット/db-story-booster-01-st01-fcabbd"
  }
 ]
