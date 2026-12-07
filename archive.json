@@ -144,7 +144,7 @@
     "1人1回まで"
    ]
   },
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "c/dmm通販/ワンピカ-box-世界最強の戦士-op-17-6baecb": {
   "product": "ワンピカ BOX「世界最強の戦士【OP-17】」",
@@ -165,7 +165,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "c/geo-抽選専用サイト/ポケカ-30th-celebration-カードセット-ハドウシーカー-2e2129": {
   "product": "ポケカ 30th CELEBRATION カードセット／ハドウシーカー",
@@ -207,7 +207,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "c/jump-shop-東京ドームシティ店/ワンピカ-ブースターパック-神の支配-op-18-購入用-事前入店抽選-ed6688": {
   "product": "ワンピカ ブースターパック「神の支配」【OP-18】購入用 事前入店抽選",
@@ -847,7 +847,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "c/イトーヨーカドーネット通販/ポケカ-mega-拡張パック-ハドウシーカー-1box-送料-1人1点-06ef24": {
   "product": "ポケカ MEGA 拡張パック ハドウシーカー 1BOX ＋送料・1人1点",
@@ -963,6 +963,27 @@
   "store": "カードマックス秋葉原店",
   "url": "https://www.cardmax.jp/smartphone/page17.html"
  },
+ "c/カードラボ-各店/ポケカ-30th-celebration-プレミアムデッキセット-エーフィ-ブラ-a5e7cd": {
+  "product": "ポケカ 30th CELEBRATION／プレミアムデッキセット エーフィ・ブラッキー",
+  "store": "カードラボ 各店",
+  "kind": "抽選",
+  "receipt": "店頭受取",
+  "platform": "rare-zaiko.blog.jp",
+  "url": "https://rare-zaiko.blog.jp/archives/31035617.html",
+  "has_time": false,
+  "deadline": "2027-08-09T23:59:00+09:00",
+  "start": "2027-08-09T23:59:00+09:00",
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "last_seen": "2026-12-08"
+ },
  "c/カーナベル/ポケカ-mega-30th-celebration-box-ced22a": {
   "deadline": "2026-09-07T23:59:00+09:00",
   "has_time": true,
@@ -994,7 +1015,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "c/ガンリュウ/ポケカ-mega-30th-celebration-box-プレミアムデッキセッ-959167": {
   "product": "ポケカ MEGA「30th CELEBRATION」BOX ／ プレミアムデッキセット エーフィ・ブラッキー",
@@ -1531,7 +1552,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "c/ナムコパークス-オンラインストア/ワンピカ-op-18-神の支配-購入権チケット抽選-dfb4a5": {
   "product": "ワンピカ OP-18「神の支配」購入権チケット抽選",
@@ -1725,6 +1746,27 @@
   "deadline": "2026-09-17T23:00:00+09:00",
   "start": "2026-09-11T11:00:00+09:00",
   "last_seen": "2026-09-15"
+ },
+ "c/プレミアムバンダイ/ワンピカ-box-決戦の刻-op-16-再販-1人1box-3a460e": {
+  "product": "ワンピカ BOX「決戦の刻【OP-16】」再販 ・1人1BOX",
+  "store": "プレミアムバンダイ",
+  "kind": "抽選",
+  "receipt": "配送あり",
+  "platform": "プレミアムバンダイ",
+  "url": "https://p-bandai.jp/item/item-1000262353/",
+  "has_time": true,
+  "deadline": "2026-12-14T23:00:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "last_seen": "2026-12-08"
  },
  "c/プレミアムバンダイ/ワンピカ-luffy-s-商品-258404": {
   "product": "ワンピカ LUFFY's ONE PIECE カードゲーム -ドン!!カード-（2次受注・2027年6月発送予定）",
