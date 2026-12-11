@@ -1,47 +1,24 @@
 [
  {
-  "deadline": "2026-12-08T15:00:00+09:00",
+  "deadline": "2026-12-13T23:59:00+09:00",
   "has_time": true,
   "start": null,
   "start_has_time": false,
-  "product": "ワンピカ BOX「世界最強の戦士【OP-17】」",
+  "product": "ポケカ MEGA 拡張パック ストームエメラルダ BOX／ハドウシーカー BOX",
   "exclusive": false,
   "charge": false,
-  "store": "DMM通販",
+  "store": "ポケモンカードラウンジ渋谷",
   "kind": "抽選",
-  "receipt": "配送あり",
+  "receipt": "店頭受取",
   "cond": {
    "member": null,
    "past": null,
    "idv": null,
    "other": []
   },
-  "url": "https://www.dmm.com/mono/hobby/-/detail/=/cid=c260802008_lo2609/",
-  "platform": "dmm.com",
-  "path": "c/dmm通販/ワンピカ-box-世界最強の戦士-op-17-6baecb"
- },
- {
-  "deadline": "2026-12-09T23:59:00+09:00",
-  "has_time": true,
-  "start": null,
-  "start_has_time": false,
-  "product": "ポケカ 拡張パック 30th CELEBRATION BOX",
-  "exclusive": false,
-  "charge": true,
-  "store": "DMMマイカ",
-  "kind": "抽選",
-  "receipt": "配送あり",
-  "cond": {
-   "member": null,
-   "past": "過去の購入実績は条件なし",
-   "idv": null,
-   "other": [
-    "1人1回まで"
-   ]
-  },
-  "url": "https://myca.dmm.com/campaign/30thbox-dec03",
-  "platform": "myca.dmm.com",
-  "path": "c/dmmマイカ/ポケカ-拡張パック-30th-celebration-box-60bae9"
+  "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
+  "platform": "cloud-pass.jp",
+  "path": "c/ポケモンカードラウンジ渋谷/ポケカ-mega-拡張パック-ストームエメラルダ-box-ハドウシーカー-box-4e16e8"
  },
  {
   "deadline": "2026-12-14T23:00:00+09:00",

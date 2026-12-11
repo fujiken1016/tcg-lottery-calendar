@@ -1766,7 +1766,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-12"
  },
  "c/プレミアムバンダイ/ワンピカ-luffy-s-商品-258404": {
   "product": "ワンピカ LUFFY's ONE PIECE カードゲーム -ドン!!カード-（2次受注・2027年6月発送予定）",
@@ -1852,6 +1852,27 @@
    ]
   },
   "last_seen": "2026-11-29"
+ },
+ "c/ポケモンカードラウンジ渋谷/ポケカ-mega-拡張パック-ストームエメラルダ-box-ハドウシーカー-box-4e16e8": {
+  "product": "ポケカ MEGA 拡張パック ストームエメラルダ BOX／ハドウシーカー BOX",
+  "store": "ポケモンカードラウンジ渋谷",
+  "kind": "抽選",
+  "receipt": "店頭受取",
+  "platform": "cloud-pass.jp",
+  "url": "https://cloud-pass.jp/pr/79f1fb952d2c4140d78bcd116acbf3790826c9c67ef4b5d88afc50082fd67a02",
+  "has_time": true,
+  "deadline": "2026-12-13T23:59:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "last_seen": "2026-12-12"
  },
  "c/ポケモンカード公式/ポケカ-プロモカード-メガエルレイド-ex-sar-抽選-2-000名-a03a00": {
   "product": "ポケカ プロモカード「メガエルレイド ex」SAR／抽選 2,000名",
