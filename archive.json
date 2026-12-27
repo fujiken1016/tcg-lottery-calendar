@@ -444,6 +444,27 @@
   "store": "MINT新宿店",
   "url": "https://docs.google.com/forms/d/e/1FAIpQLSehWwvtPBxi0t6c0oDaO20vf7EkARQHY75RY7D0DuF4oh6X4Q/viewform"
  },
+ "c/myca-dmm-com/dmmマイカ-30th-celebration-を含むポケカ福袋-抽選-6dfaba": {
+  "product": "DMMマイカ『30th CELEBRATION を含むポケカ福袋』抽選",
+  "store": "myca.dmm.com",
+  "kind": "発表 12/25中・購入",
+  "receipt": "受取方法は公式で確認",
+  "platform": "myca.dmm.com",
+  "url": "https://myca.dmm.com/campaign/fukubukuro-pokemon2026",
+  "has_time": true,
+  "deadline": "2026-12-24T23:59:00+09:00",
+  "start": null,
+  "start_has_time": false,
+  "exclusive": false,
+  "charge": false,
+  "cond": {
+   "member": null,
+   "past": null,
+   "idv": null,
+   "other": []
+  },
+  "last_seen": "2026-12-24"
+ },
  "c/shibuya-tsutaya/ポケカ-mega-拡張パック-ハドウシーカー-販売予約-抽選-03aad8": {
   "product": "ポケカ MEGA 拡張パック「ハドウシーカー」販売予約 抽選",
   "store": "SHIBUYA TSUTAYA",
@@ -1766,7 +1787,7 @@
    "idv": null,
    "other": []
   },
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "c/プレミアムバンダイ/ワンピカ-luffy-s-商品-258404": {
   "product": "ワンピカ LUFFY's ONE PIECE カードゲーム -ドン!!カード-（2次受注・2027年6月発送予定）",
